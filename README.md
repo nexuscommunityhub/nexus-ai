@@ -1,5 +1,3 @@
-# NEXUS AI — Coding Foundation Model
-
 Experimental from-scratch language-model research focused on code. This first milestone validates
 the training pipeline; it is not intended to match Claude or other large commercial models.
 
