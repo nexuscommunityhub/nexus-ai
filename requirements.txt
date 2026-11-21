@@ -1,0 +1,1 @@
+torch>=2.2\npytest>=8.0\npyyaml>=6.0\n
